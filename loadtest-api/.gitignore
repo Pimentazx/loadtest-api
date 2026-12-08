@@ -1,0 +1,33 @@
+
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.swp
+
+# Relatórios gerados pelo JMeter
+reports/*
+!reports/.gitkeep
+
+# Arquivos de backup do JMeter
+*.jmx.bak
